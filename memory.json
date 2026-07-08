@@ -1,0 +1,62 @@
+{
+  "name": "",
+  "preferred_voice": "male",
+  "wake_word_mode": true,
+  "frequent_apps": {
+    "chrome for me": 1,
+    "chrome": 1
+  },
+  "history": [
+    {
+      "role": "user",
+      "text": "can you open chrome for me",
+      "timestamp": "2026-04-30T21:42:39.517333"
+    },
+    {
+      "role": "atlas",
+      "text": "Opening chrome for me.",
+      "timestamp": "2026-04-30T21:42:39.538331"
+    },
+    {
+      "role": "user",
+      "text": "hatless",
+      "timestamp": "2026-05-01T10:59:27.039030"
+    },
+    {
+      "role": "atlas",
+      "text": "I'm currently in offline mode. I can still open apps, control volume, take screenshots, and perform other system commands. Try asking me to open something or check the time.",
+      "timestamp": "2026-05-01T10:59:31.805192"
+    },
+    {
+      "role": "user",
+      "text": "open chrome",
+      "timestamp": "2026-05-01T11:04:12.461580"
+    },
+    {
+      "role": "atlas",
+      "text": "Opening chrome.",
+      "timestamp": "2026-05-01T11:04:12.481589"
+    },
+    {
+      "role": "user",
+      "text": "hey",
+      "timestamp": "2026-05-04T09:28:40.859135"
+    },
+    {
+      "role": "atlas",
+      "text": "I'm currently in offline mode. I can still open apps, control volume, take screenshots, and perform other system commands. Try asking me to open something or check the time.",
+      "timestamp": "2026-05-04T09:28:44.441689"
+    },
+    {
+      "role": "user",
+      "text": "names for me",
+      "timestamp": "2026-05-04T09:29:40.598452"
+    },
+    {
+      "role": "atlas",
+      "text": "I'm currently in offline mode. I can still open apps, control volume, take screenshots, and perform other system commands. Try asking me to open something or check the time.",
+      "timestamp": "2026-05-04T09:29:41.858800"
+    }
+  ],
+  "created_at": "2026-04-30T14:40:23.014806"
+}
